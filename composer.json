@@ -1,0 +1,24 @@
+{
+  "name": "omarkv/whatsapp-crypto",
+  "description": "PSR-7 Stream Decorators for WhatsApp encryption standards",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "WhatsAppCrypto\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Omakrv",
+      "email": "hertynhgy@rambler.ru"
+    }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "php": "^8.1",
+    "guzzlehttp/psr7": "^2.0",
+    "ext-openssl": "*",
+    "ext-hash": "*"
+  }
+}
